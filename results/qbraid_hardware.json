@@ -1,0 +1,105 @@
+{
+  "device_qrn": "rigetti:rigetti:qpu:cepheus-1-108q",
+  "shots": 128,
+  "validation_type": "shallow_QSIG_single_excitation",
+  "generator": "S(1, 5)",
+  "optimized_parameter": 0.06990968742495318,
+  "jobs": [
+    {
+      "job_id": "rigetti:rigetti:qpu:cepheus-1-108q-dc3b-qjob-6a6646730936bd6f4cece3d1",
+      "status": "JobStatus.COMPLETED",
+      "success": true,
+      "counts": {
+        "10001000": 1,
+        "10010000": 4,
+        "10010010": 1,
+        "10011000": 1,
+        "10100000": 5,
+        "10100100": 3,
+        "10101000": 2,
+        "10110000": 18,
+        "10110100": 2,
+        "10111000": 9,
+        "10111100": 3,
+        "11000000": 4,
+        "11001000": 1,
+        "11010000": 9,
+        "11010100": 1,
+        "11011000": 4,
+        "11011100": 1,
+        "11100000": 8,
+        "11100100": 2,
+        "11101000": 3,
+        "11110000": 22,
+        "11110001": 2,
+        "11110010": 1,
+        "11110100": 5,
+        "11111000": 4,
+        "11111001": 1,
+        "11111100": 2,
+        "00010000": 2,
+        "00011100": 1,
+        "01010000": 1,
+        "01100000": 1,
+        "01110000": 2,
+        "01111000": 2
+      },
+      "particle_number_survival": 0.3515625,
+      "metadata": {
+        "name": null,
+        "shots": 128,
+        "deviceQrn": "rigetti:rigetti:qpu:cepheus-1-108q",
+        "tags": {},
+        "runtimeOptions": {
+          "compiler_timeout": 120
+        },
+        "groupJobQrn": null,
+        "jobQrn": "rigetti:rigetti:qpu:cepheus-1-108q-dc3b-qjob-6a6646730936bd6f4cece3d1",
+        "vendor": "rigetti",
+        "provider": "rigetti",
+        "status": "JobStatus.COMPLETED",
+        "experimentType": "gate_model",
+        "queuePosition": null,
+        "timeStamps": {
+          "createdAt": "2026-07-26 17:40:12.098000+00:00",
+          "endedAt": "2026-07-26 18:03:12.921000+00:00",
+          "executionDuration": 59
+        },
+        "cost": 11.8554,
+        "estimatedCost": 21.38144611186903,
+        "metadata": {
+          "ro_sources": {
+            "ro[2]": "q2_classified",
+            "q6_unclassified": "q6_unclassified",
+            "ro[1]": "q1_classified",
+            "ro[6]": "q6_classified",
+            "q5_unclassified": "q5_unclassified",
+            "q1_unclassified": "q1_unclassified",
+            "q7_unclassified": "q7_unclassified",
+            "ro[3]": "q3_classified",
+            "ro[7]": "q7_classified",
+            "ro[0]": "q0_classified",
+            "ro[4]": "q4_classified",
+            "q0_unclassified": "q0_unclassified",
+            "ro[5]": "q5_classified",
+            "q3_unclassified": "q3_unclassified",
+            "q2_unclassified": "q2_unclassified",
+            "q4_unclassified": "q4_unclassified"
+          }
+        },
+        "numCircuits": 1,
+        "program": "format='qasm3' data='OPENQASM 3.0;\\ninclude \"stdgates.inc\";\\nqubit[8] q;\\nbit[8] c;\\nx q[0];\\nx q[1];\\nx q[2];\\nx q[3];\\nsdg q[1];\\nh q[1];\\nh q[5];\\ncx q[1], q[2];\\ncx q[2], q[3];\\ncx q[3], q[4];\\ncx q[4], q[5];\\nrz(-0.06990968742495318) q[5];\\ncx q[4], q[5];\\ncx q[3], q[4];\\ncx q[2], q[3];\\ncx q[1], q[2];\\nh q[5];\\nh q[1];\\ns q[1];\\nh q[1];\\nsdg q[5];\\nh q[5];\\ncx q[1], q[2];\\ncx q[2], q[3];\\ncx q[3], q[4];\\ncx q[4], q[5];\\nrz(0.06990968742495318) q[5];\\ncx q[4], q[5];\\ncx q[3], q[4];\\ncx q[2], q[3];\\ncx q[1], q[2];\\nh q[5];\\ns q[5];\\nh q[1];\\nc = measure q;\\n'"
+      },
+      "noise_analysis": {
+        "raw_distribution_fidelity": 0.17833476353898456,
+        "raw_total_variation_distance": 0.8232455925277044,
+        "raw_particle_number_survival": 0.3515625,
+        "postselected_shots": 45,
+        "retention_fraction": 0.3515625,
+        "postselected_distribution_fidelity": 0.5072633273997784,
+        "postselected_total_variation_distance": 0.5062317036388155,
+        "mitigation": "four-electron particle-number postselection"
+      }
+    }
+  ]
+}

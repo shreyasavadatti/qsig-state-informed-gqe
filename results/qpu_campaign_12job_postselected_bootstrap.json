@@ -1,0 +1,295 @@
+{
+  "molecule_name": "triethylsulfonium",
+  "jobs_reanalyzed": 12,
+  "shots_per_job": 1024,
+  "total_hardware_shots_reanalyzed": 12288,
+  "bootstrap_replicates": 5000,
+  "postselection_rule": "Hamming weight 4 applied identically to both methods in computational basis 0 only. Rotated bases are left unfiltered to avoid biased estimators.",
+  "methods": {
+    "fixed_depth_baseline": {
+      "method": "fixed_depth_baseline",
+      "hamiltonian_constant_hartree": -624.9093887260906,
+      "ideal_truncated_energy_hartree": -626.2154974194627,
+      "raw_truncated_energy_hartree": -625.6013403154948,
+      "raw_energy_95ci_hartree": [
+        -625.6336353344004,
+        -625.5682951639503
+      ],
+      "raw_absolute_error_mHa": 614.1571039679548,
+      "raw_absolute_error_95ci_mHa": [
+        581.8620850622608,
+        647.2022555123573
+      ],
+      "mitigated_truncated_energy_hartree": -625.8609489876451,
+      "mitigated_energy_95ci_hartree": [
+        -625.8976688163245,
+        -625.8215362428251
+      ],
+      "mitigated_absolute_error_mHa": 354.5484318176477,
+      "mitigated_absolute_error_95ci_mHa": [
+        317.82860313815604,
+        393.96117663760606
+      ],
+      "basis_contributions": [
+        {
+          "basis_index": 0,
+          "measurement_basis": "ZZZZZZZZ",
+          "bit_order": "direct",
+          "raw_contribution_hartree": -0.6913440759209254,
+          "raw_contribution_95ci_hartree": [
+            -0.723389052569975,
+            -0.6581860689709834
+          ],
+          "mitigated_contribution_hartree": -0.9509527480712229,
+          "mitigated_contribution_95ci_hartree": [
+            -0.9876440248373743,
+            -0.9118666486307582
+          ],
+          "ideal_contribution_hartree": -1.3061086933721,
+          "particle_postselection_applied": true,
+          "retained_fraction": 0.427734375
+        },
+        {
+          "basis_index": 1,
+          "measurement_basis": "YZZZZZYZ",
+          "bit_order": "direct",
+          "raw_contribution_hartree": -0.0006487403118840504,
+          "raw_contribution_95ci_hartree": [
+            -0.0016029301877066291,
+            0.00030407660267335005
+          ],
+          "mitigated_contribution_hartree": -0.0006487403118840504,
+          "mitigated_contribution_95ci_hartree": [
+            -0.0016029301877066291,
+            0.00030407660267335005
+          ],
+          "ideal_contribution_hartree": 0.0,
+          "particle_postselection_applied": false,
+          "retained_fraction": 1.0
+        },
+        {
+          "basis_index": 2,
+          "measurement_basis": "XZZZZZXZ",
+          "bit_order": "direct",
+          "raw_contribution_hartree": 0.00013599448341042038,
+          "raw_contribution_95ci_hartree": [
+            -0.0008390937280970772,
+            0.0011453034876393955
+          ],
+          "mitigated_contribution_hartree": 0.00013599448341042038,
+          "mitigated_contribution_95ci_hartree": [
+            -0.0008390937280970772,
+            0.0011453034876393955
+          ],
+          "ideal_contribution_hartree": 0.0,
+          "particle_postselection_applied": false,
+          "retained_fraction": 1.0
+        },
+        {
+          "basis_index": 3,
+          "measurement_basis": "ZYZZZZZY",
+          "bit_order": "direct",
+          "raw_contribution_hartree": -0.00013378601640651495,
+          "raw_contribution_95ci_hartree": [
+            -0.0011095846270353991,
+            0.0008956846855210243
+          ],
+          "mitigated_contribution_hartree": -0.00013378601640651495,
+          "mitigated_contribution_95ci_hartree": [
+            -0.0011095846270353991,
+            0.0008956846855210243
+          ],
+          "ideal_contribution_hartree": 0.0,
+          "particle_postselection_applied": false,
+          "retained_fraction": 1.0
+        },
+        {
+          "basis_index": 4,
+          "measurement_basis": "ZXZZZZZX",
+          "bit_order": "direct",
+          "raw_contribution_hartree": -0.00023042252415445496,
+          "raw_contribution_95ci_hartree": [
+            -0.0012199988438072143,
+            0.0007709847086482196
+          ],
+          "mitigated_contribution_hartree": -0.00023042252415445496,
+          "mitigated_contribution_95ci_hartree": [
+            -0.0012199988438072143,
+            0.0007709847086482196
+          ],
+          "ideal_contribution_hartree": 0.0,
+          "particle_postselection_applied": false,
+          "retained_fraction": 1.0
+        },
+        {
+          "basis_index": 5,
+          "measurement_basis": "YXZZZZXY",
+          "bit_order": "direct",
+          "raw_contribution_hartree": 0.000269440885804629,
+          "raw_contribution_95ci_hartree": [
+            -0.0002526008304418397,
+            0.000808322657413887
+          ],
+          "mitigated_contribution_hartree": 0.000269440885804629,
+          "mitigated_contribution_95ci_hartree": [
+            -0.0002526008304418397,
+            0.000808322657413887
+          ],
+          "ideal_contribution_hartree": -9.876435721042283e-30,
+          "particle_postselection_applied": false,
+          "retained_fraction": 1.0
+        }
+      ]
+    },
+    "qsig_selected": {
+      "method": "qsig_selected",
+      "hamiltonian_constant_hartree": -624.9093887260906,
+      "ideal_truncated_energy_hartree": -626.2155091229604,
+      "raw_truncated_energy_hartree": -625.565768781903,
+      "raw_energy_95ci_hartree": [
+        -625.5953164516128,
+        -625.5361750573801
+      ],
+      "raw_absolute_error_mHa": 649.7403410573952,
+      "raw_absolute_error_95ci_mHa": [
+        620.1926713475615,
+        679.3340655803348
+      ],
+      "mitigated_truncated_energy_hartree": -625.7554056248554,
+      "mitigated_energy_95ci_hartree": [
+        -625.7888090938056,
+        -625.7216178534024
+      ],
+      "mitigated_absolute_error_mHa": 460.1034981050134,
+      "mitigated_absolute_error_95ci_mHa": [
+        426.70002915475607,
+        493.8912695579148
+      ],
+      "basis_contributions": [
+        {
+          "basis_index": 0,
+          "measurement_basis": "ZZZZZZZZ",
+          "bit_order": "direct",
+          "raw_contribution_hartree": -0.6558138997844699,
+          "raw_contribution_95ci_hartree": [
+            -0.6849631903719546,
+            -0.626211717886245
+          ],
+          "mitigated_contribution_hartree": -0.8454507427368965,
+          "mitigated_contribution_95ci_hartree": [
+            -0.8785511212738626,
+            -0.8118017625966324
+          ],
+          "ideal_contribution_hartree": -1.306120396869799,
+          "particle_postselection_applied": true,
+          "retained_fraction": 0.30859375
+        },
+        {
+          "basis_index": 1,
+          "measurement_basis": "YZZZZZYZ",
+          "bit_order": "direct",
+          "raw_contribution_hartree": -7.62698102766525e-05,
+          "raw_contribution_95ci_hartree": [
+            -0.0008997192621197569,
+            0.0007100949189291126
+          ],
+          "mitigated_contribution_hartree": -7.62698102766525e-05,
+          "mitigated_contribution_95ci_hartree": [
+            -0.0008997192621197569,
+            0.0007100949189291126
+          ],
+          "ideal_contribution_hartree": 0.0,
+          "particle_postselection_applied": false,
+          "retained_fraction": 1.0
+        },
+        {
+          "basis_index": 2,
+          "measurement_basis": "XZZZZZXZ",
+          "bit_order": "direct",
+          "raw_contribution_hartree": 0.00041682650519199584,
+          "raw_contribution_95ci_hartree": [
+            -0.0004997128052401694,
+            0.0013071933206234925
+          ],
+          "mitigated_contribution_hartree": 0.00041682650519199584,
+          "mitigated_contribution_95ci_hartree": [
+            -0.0004997128052401694,
+            0.0013071933206234925
+          ],
+          "ideal_contribution_hartree": 0.0,
+          "particle_postselection_applied": false,
+          "retained_fraction": 1.0
+        },
+        {
+          "basis_index": 3,
+          "measurement_basis": "ZYZZZZZY",
+          "bit_order": "direct",
+          "raw_contribution_hartree": -0.0005587044251382622,
+          "raw_contribution_95ci_hartree": [
+            -0.0015312789208606706,
+            0.0004054186501991874
+          ],
+          "mitigated_contribution_hartree": -0.0005587044251382622,
+          "mitigated_contribution_95ci_hartree": [
+            -0.0015312789208606706,
+            0.0004054186501991874
+          ],
+          "ideal_contribution_hartree": 0.0,
+          "particle_postselection_applied": false,
+          "retained_fraction": 1.0
+        },
+        {
+          "basis_index": 4,
+          "measurement_basis": "ZXZZZZZX",
+          "bit_order": "direct",
+          "raw_contribution_hartree": -0.00019644779942372818,
+          "raw_contribution_95ci_hartree": [
+            -0.0011862863325235598,
+            0.000792781252828087
+          ],
+          "mitigated_contribution_hartree": -0.00019644779942372818,
+          "mitigated_contribution_95ci_hartree": [
+            -0.0011862863325235598,
+            0.000792781252828087
+          ],
+          "ideal_contribution_hartree": 0.0,
+          "particle_postselection_applied": false,
+          "retained_fraction": 1.0
+        },
+        {
+          "basis_index": 5,
+          "measurement_basis": "YXZZZZXY",
+          "bit_order": "direct",
+          "raw_contribution_hartree": -0.0001515604982651038,
+          "raw_contribution_95ci_hartree": [
+            -0.0006736022145115725,
+            0.00037048121798136487
+          ],
+          "mitigated_contribution_hartree": -0.0001515604982651038,
+          "mitigated_contribution_95ci_hartree": [
+            -0.0006736022145115725,
+            0.00037048121798136487
+          ],
+          "ideal_contribution_hartree": 0.0,
+          "particle_postselection_applied": false,
+          "retained_fraction": 1.0
+        }
+      ]
+    }
+  },
+  "comparison": {
+    "raw_qsig_minus_fixed_error_mHa": 35.583237089440445,
+    "raw_difference_95ci_mHa": [
+      -8.479045591317913,
+      80.35457942147558
+    ],
+    "raw_probability_qsig_lower_error": 0.0572,
+    "mitigated_qsig_minus_fixed_error_mHa": 105.55506628736566,
+    "mitigated_difference_95ci_mHa": [
+      54.56905439182833,
+      156.2053876809898
+    ],
+    "mitigated_probability_qsig_lower_error": 0.0
+  },
+  "computational_quantum_advantage_demonstrated": false
+}

@@ -1,0 +1,206 @@
+{
+  "team": "QSIG",
+  "challenge": "Quantum Materials Discovery: Scaling GQE using NVIDIA CUDA-Q",
+  "seed": 11,
+  "pag_instance": {
+    "name": "trimethylsulfonium_PAG_motif",
+    "smiles": "C[S+](C)C",
+    "rhf_energy_hartree": -510.46047471238256,
+    "active_space": [
+      4,
+      4
+    ],
+    "qubits": 8,
+    "hamiltonian_terms": 381,
+    "generator_pool": 52,
+    "active_indices": [
+      18,
+      20,
+      22,
+      23
+    ]
+  },
+  "exact_energy_hartree": -511.87783170893795,
+  "expert_energy_hartree": -511.87439487485005,
+  "expert_energy_error_mHa": 3.4368340878927484,
+  "qse_gaps_eV": [
+    6.694813179485029,
+    7.065930513622189,
+    7.065930538256338,
+    7.770576816936978
+  ],
+  "exact_gaps_eV": [
+    6.658089103378007,
+    6.658089132505577,
+    6.658089132511764,
+    7.679181122961271
+  ],
+  "qse_gap_mae_eV": 0.23595063923597892,
+  "phase2_gap_target_met": true,
+  "expert_sequence": [
+    46,
+    21,
+    51,
+    16,
+    5,
+    7,
+    0,
+    2,
+    49,
+    19,
+    48,
+    18
+  ],
+  "expert_parameters": [
+    -0.20004433846009373,
+    -0.16621636009398347,
+    -0.21395055586136127,
+    -0.18006027158498242,
+    0.06990968742495318,
+    0.0697636421344783,
+    0.06992219104502383,
+    0.0698172153120258,
+    -0.02068547580140924,
+    0.01867480159604923,
+    0.02067733715050772,
+    -0.018688721736016486
+  ],
+  "expert_fingerprint": {
+    "schmidt_probabilities": [
+      0.8454076887373866,
+      0.12519466977332813,
+      0.011376466288288003,
+      0.011368851717567243,
+      0.004380184856389334,
+      0.0007927741139655354,
+      0.0007923971273024167,
+      0.0006869673857743544
+    ],
+    "orbital_occupations": [
+      0.9339893855879544,
+      0.9339973771453383,
+      0.9176141958966445,
+      0.9176141958966445,
+      0.07420221361352103,
+      0.07420060911111243,
+      0.07419420490187995,
+      0.07418781784690476
+    ],
+    "qfi_diagonal": [
+      3.9999999997762137,
+      3.9999999999206204,
+      3.7412028007432787,
+      3.741202800823092,
+      3.741202800781663,
+      3.725033866793726,
+      3.741202800810715,
+      3.725028250478048,
+      3.450747091340619,
+      3.400777585460209,
+      3.4494475398060698,
+      3.4006839042328796
+    ],
+    "particle_leakage": 7.615412601153342e-36
+  },
+  "ablations": [
+    {
+      "method": "energy_only",
+      "energy_hartree": -511.87439487485005,
+      "energy_error_mHa": 3.4368340878927484,
+      "target_fingerprint_distance": 1.5911333694780905,
+      "particle_leakage": 7.615412601153342e-36,
+      "operator_count": 12
+    },
+    {
+      "method": "no_qfi",
+      "energy_hartree": -511.86726204047795,
+      "energy_error_mHa": 10.569668459993409,
+      "target_fingerprint_distance": 1.523164195081827,
+      "particle_leakage": 1.151470185027357e-35,
+      "operator_count": 12
+    },
+    {
+      "method": "full_qsig",
+      "energy_hartree": -511.8602565644545,
+      "energy_error_mHa": 17.57514448343045,
+      "target_fingerprint_distance": 1.4885443550915842,
+      "particle_leakage": 1.638283908216989e-35,
+      "operator_count": 12
+    },
+    {
+      "method": "adaptive_fixed_ansatz",
+      "energy_hartree": -511.87439487485005,
+      "energy_error_mHa": 3.4368340878927484,
+      "target_fingerprint_distance": 1.5911333694780905,
+      "particle_leakage": 7.615412601153342e-36,
+      "operator_count": 12
+    },
+    {
+      "method": "exact_CASCI",
+      "energy_hartree": -511.87783170893795,
+      "energy_error_mHa": 0.0,
+      "target_fingerprint_distance": null,
+      "particle_leakage": 0.0,
+      "operator_count": null
+    }
+  ],
+  "shot_audit": [
+    {
+      "shots": 256,
+      "mean_leakage": 0.0,
+      "max_leakage": 0.0,
+      "binomial_resolution": 0.00390625
+    },
+    {
+      "shots": 1024,
+      "mean_leakage": 0.0,
+      "max_leakage": 0.0,
+      "binomial_resolution": 0.0009765625
+    },
+    {
+      "shots": 2048,
+      "mean_leakage": 0.0,
+      "max_leakage": 0.0,
+      "binomial_resolution": 0.00048828125
+    }
+  ],
+  "cudaq": {
+    "available": true,
+    "target": "qpp-cpu",
+    "energy_hartree": -511.8743948748502,
+    "difference_from_numpy": -1.7053025658242404e-13
+  },
+  "scaling": [
+    {
+      "active_space": "(4e,4o)",
+      "qubits": 8,
+      "single_excitation_pool": 16,
+      "double_excitation_pool": 36,
+      "demonstration_gate_count": 28,
+      "statevector_bytes": 4096,
+      "fingerprint_method": "exact Schmidt/QFI/QSE"
+    },
+    {
+      "active_space": "(10e,10o)",
+      "qubits": 20,
+      "single_excitation_pool": 100,
+      "double_excitation_pool": 2025,
+      "demonstration_gate_count": 70,
+      "statevector_bytes": 16777216,
+      "fingerprint_method": "low-order RDM + classical shadows + selected QSE"
+    },
+    {
+      "active_space": "(20e,20o)",
+      "qubits": 40,
+      "single_excitation_pool": 400,
+      "double_excitation_pool": 36100,
+      "demonstration_gate_count": 140,
+      "statevector_bytes": 17592186044416,
+      "fingerprint_method": "low-order RDM + classical shadows + selected QSE"
+    }
+  ],
+  "qbraid_simulator_submitted": false,
+  "qbraid_hardware_submitted": true,
+  "qbraid_20q_40q_scaling_submitted": false,
+  "qbraid_20q_hardware_submitted": false
+}

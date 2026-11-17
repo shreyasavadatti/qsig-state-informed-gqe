@@ -1,0 +1,20 @@
+{
+  "device_qrn": "qbraid:qbraid:sim:qir-sv",
+  "shots": 128,
+  "jobs": [
+    {
+      "setting": "ZZZZZZZZ",
+      "job_id": "qbraid:qbraid:sim:qir-sv-dc3b-qjob-6a6644ff0936bd6f4cece354",
+      "counts": {
+        "00110011": 2,
+        "00111100": 2,
+        "01110010": 2,
+        "10110001": 1,
+        "11000011": 5,
+        "11001100": 3,
+        "11110000": 113
+      },
+      "details": "{'time_stamps': TimeStamps(createdAt=datetime.datetime(2026, 7, 26, 17, 34, 1, tzinfo=datetime.timezone.utc), endedAt=datetime.datetime(2026, 7, 26, 17, 34, 2, tzinfo=datetime.timezone.utc), executionDuration=590), 'cost': Credits('0'), 'status': <COMPLETED: 'job has successfully run'>, 'memoryUsageMb': 0, 'cpuUsagePercent': 6.2, 'runnerVersion': '0.7.5', 'runnerSeed': None}"
+    }
+  ]
+}

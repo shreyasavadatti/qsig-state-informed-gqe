@@ -1,0 +1,13 @@
+{
+  "computational_quantum_advantage_demonstrated": false,
+  "classical_exact_baseline_wins_at_8_qubits": true,
+  "demonstrated_quantum_benefit": "state-observable-conditioned generation plus symmetry-based hardware diagnosis/mitigation",
+  "full_qsig_target_fingerprint_improvement_percent": 6.447543389788663,
+  "full_qsig_energy_penalty_mHa_vs_energy_only": 14.138310395537701,
+  "qse_gap_mae_eV": 0.23595063923597892,
+  "phase2_gap_target_met": true,
+  "hardware_fidelity_gain_from_postselection": 2.844444444444445,
+  "hardware_postselection_retention": 0.3515625,
+  "forty_qubit_statevector_TiB": 16.0,
+  "next_falsifiable_test": "On a 20-qubit chemical Hamiltonian, compare useful PAG candidates per dollar at matched wall-clock time and energy tolerance against tensor-network and selected-CI baselines."
+}

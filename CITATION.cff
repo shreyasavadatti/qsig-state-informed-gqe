@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "QSIG: a state-informed generative quantum eigensolver for EUV photoacid-generator screening"
+abstract: >-
+  QSIG replaces the scalar ground-state energy returned by a standard generative
+  quantum eigensolver with a state fingerprint (Schmidt probabilities, orbital
+  occupations, diagonal quantum Fisher information, quantum subspace expansion
+  gaps, and particle-number leakage), and optimizes the generator against it.
+  On an 8-qubit (4e,4o) sulfonium active space, fingerprint-guided ansatz
+  selection halves the entangling-gate count at no cost in exact energy. A
+  12-job campaign on Rigetti Cepheus-1-108Q falsified the accompanying hardware
+  hypothesis: the shallower circuit measured worse. Both results are reported.
+authors:
+  - family-names: Savadatti
+    given-names: Shreya
+    affiliation: Carnegie Mellon University
+version: "1.0.0"
+date-released: "2026-11-15"
+license: MIT
+keywords:
+  - quantum computing
+  - generative quantum eigensolver
+  - variational quantum algorithms
+  - quantum chemistry
+  - photoacid generators
+  - EUV lithography
+  - CUDA-Q
+  - qBraid

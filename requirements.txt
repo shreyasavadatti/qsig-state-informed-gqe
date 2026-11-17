@@ -1,0 +1,2 @@
+# Only what scripts/ needs. The notebook installs its own, heavier stack in Section 0.
+matplotlib>=3.7

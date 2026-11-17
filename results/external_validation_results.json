@@ -1,0 +1,94 @@
+{
+  "molecule": "trimethylsulfonium",
+  "smiles": "C[S+](C)C",
+  "geometry_source": "RDKit ETKDGv3 seed 11 followed by UFF; identical to the embedded QSIG geometry",
+  "basis": "sto-3g",
+  "charge": 1,
+  "spin": 0,
+  "methods": {
+    "b3lyp": {
+      "ground_energy_hartree": -511.9091792221331,
+      "tddft_excitation_energies_eV": [
+        9.200292017379251,
+        10.588549778727817,
+        10.588565216458965,
+        12.641863224058238
+      ],
+      "oscillator_strengths": [
+        0.003183748366651474,
+        0.06945814296758818,
+        0.06945797665016554,
+        0.13997217761421235
+      ],
+      "transition_dipoles_au": [
+        [
+          -0.030968459033130294,
+          0.02801137668276208,
+          0.1112699930611803
+        ],
+        [
+          -0.23014694378098613,
+          -0.460531768590578,
+          0.051887753898278044
+        ],
+        [
+          0.443395142594153,
+          -0.2019517402725783,
+          0.17425462762531652
+        ],
+        [
+          -0.2690257004423556,
+          -0.6110021640815472,
+          0.0789491641513125
+        ]
+      ],
+      "transition_dipole_magnitudes_au": [
+        0.11884735725486577,
+        0.5174451328049685,
+        0.5174441418360045,
+        0.6722584564546804
+      ]
+    },
+    "rhf": {
+      "ground_energy_hartree": -510.46047471238256
+    },
+    "ccsd": {
+      "ground_energy_hartree": -510.7214188681729,
+      "correlation_energy_hartree": -0.2609441557903358,
+      "converged": true
+    },
+    "eom_ee_ccsd_singlet": {
+      "excitation_energies_eV": [
+        10.684000620743262,
+        11.686504803587676,
+        11.686508220218053,
+        14.433482567267633
+      ]
+    },
+    "eom_ip_ccsd": {
+      "first_vertical_ionization_energy_eV": 14.520193115641142
+    }
+  },
+  "comparison_to_qsig_4e4o_qse": {
+    "qsig_qse_gaps_eV": [
+      6.6948,
+      7.0659,
+      7.0659,
+      7.7706
+    ],
+    "mae_vs_full_tddft_eV": 3.6055175591560675,
+    "mae_vs_full_eom_ee_ccsd_eV": 4.9733240529541565,
+    "interpretation": "The previous 0.23595 eV result is an internal QSE-versus-exact comparison for one 4e,4o Hamiltonian. It does not transfer to the full-molecule STO-3G TDDFT/EOM-CCSD spectrum because the active space and reference theories differ."
+  },
+  "runtime": {
+    "threads": 4,
+    "b3lyp_seconds": 1.06,
+    "tddft_seconds": 6.28,
+    "rhf_seconds": 0.12,
+    "ccsd_seconds": 0.27,
+    "eom_ee_ccsd_seconds": 0.76,
+    "eom_ip_ccsd_seconds": 0.05
+  },
+  "executed": true,
+  "executed_on": "2026-07-26"
+}

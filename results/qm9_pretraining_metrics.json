@@ -1,0 +1,229 @@
+{
+  "dataset": "QM9",
+  "dataset_graphs_available": 130831,
+  "graphs_used": 100000,
+  "train_graphs": 80000,
+  "validation_graphs": 10000,
+  "test_graphs": 10000,
+  "epochs": 20,
+  "batch_size": 128,
+  "device": "cpu",
+  "property_names": [
+    "dipole_D",
+    "HOMO_eV",
+    "LUMO_eV",
+    "HOMO_LUMO_gap_eV"
+  ],
+  "masked_atom_fraction": 0.15,
+  "test_mae": {
+    "dipole_D": 0.6260865330696106,
+    "HOMO_eV": 0.1702149212360382,
+    "LUMO_eV": 0.2037728726863861,
+    "HOMO_LUMO_gap_eV": 0.2535941004753113
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "training_loss": 0.47169243330955507,
+      "validation_mae": {
+        "dipole_D": 0.752497136592865,
+        "HOMO_eV": 0.24375922977924347,
+        "LUMO_eV": 0.3362605571746826,
+        "HOMO_LUMO_gap_eV": 0.3937268555164337
+      }
+    },
+    {
+      "epoch": 2,
+      "training_loss": 0.3232673835992813,
+      "validation_mae": {
+        "dipole_D": 0.7135837078094482,
+        "HOMO_eV": 0.23413261771202087,
+        "LUMO_eV": 0.27464723587036133,
+        "HOMO_LUMO_gap_eV": 0.3412214517593384
+      }
+    },
+    {
+      "epoch": 3,
+      "training_loss": 0.2912550973415375,
+      "validation_mae": {
+        "dipole_D": 0.6924173831939697,
+        "HOMO_eV": 0.20171530544757843,
+        "LUMO_eV": 0.2487054169178009,
+        "HOMO_LUMO_gap_eV": 0.3123420774936676
+      }
+    },
+    {
+      "epoch": 4,
+      "training_loss": 0.2736129715204239,
+      "validation_mae": {
+        "dipole_D": 0.69374018907547,
+        "HOMO_eV": 0.21211785078048706,
+        "LUMO_eV": 0.24835781753063202,
+        "HOMO_LUMO_gap_eV": 0.30104321241378784
+      }
+    },
+    {
+      "epoch": 5,
+      "training_loss": 0.26228346626758575,
+      "validation_mae": {
+        "dipole_D": 0.6927199363708496,
+        "HOMO_eV": 0.20229992270469666,
+        "LUMO_eV": 0.24301393330097198,
+        "HOMO_LUMO_gap_eV": 0.2973944842815399
+      }
+    },
+    {
+      "epoch": 6,
+      "training_loss": 0.2555143998861313,
+      "validation_mae": {
+        "dipole_D": 0.6740567088127136,
+        "HOMO_eV": 0.19215092062950134,
+        "LUMO_eV": 0.23204267024993896,
+        "HOMO_LUMO_gap_eV": 0.2970145046710968
+      }
+    },
+    {
+      "epoch": 7,
+      "training_loss": 0.24632289843559266,
+      "validation_mae": {
+        "dipole_D": 0.6590080857276917,
+        "HOMO_eV": 0.18513846397399902,
+        "LUMO_eV": 0.22214077413082123,
+        "HOMO_LUMO_gap_eV": 0.28857481479644775
+      }
+    },
+    {
+      "epoch": 8,
+      "training_loss": 0.24117675151824952,
+      "validation_mae": {
+        "dipole_D": 0.6666110157966614,
+        "HOMO_eV": 0.1843048632144928,
+        "LUMO_eV": 0.21936635673046112,
+        "HOMO_LUMO_gap_eV": 0.2741691768169403
+      }
+    },
+    {
+      "epoch": 9,
+      "training_loss": 0.23918418657779694,
+      "validation_mae": {
+        "dipole_D": 0.6543936729431152,
+        "HOMO_eV": 0.18396645784378052,
+        "LUMO_eV": 0.2221287339925766,
+        "HOMO_LUMO_gap_eV": 0.2839462161064148
+      }
+    },
+    {
+      "epoch": 10,
+      "training_loss": 0.23138624522686005,
+      "validation_mae": {
+        "dipole_D": 0.6480869650840759,
+        "HOMO_eV": 0.18443700671195984,
+        "LUMO_eV": 0.22131694853305817,
+        "HOMO_LUMO_gap_eV": 0.28630465269088745
+      }
+    },
+    {
+      "epoch": 11,
+      "training_loss": 0.22896423182487488,
+      "validation_mae": {
+        "dipole_D": 0.6466913223266602,
+        "HOMO_eV": 0.18275198340415955,
+        "LUMO_eV": 0.22364790737628937,
+        "HOMO_LUMO_gap_eV": 0.2765616178512573
+      }
+    },
+    {
+      "epoch": 12,
+      "training_loss": 0.2263691695213318,
+      "validation_mae": {
+        "dipole_D": 0.6466465592384338,
+        "HOMO_eV": 0.1757393479347229,
+        "LUMO_eV": 0.21047461032867432,
+        "HOMO_LUMO_gap_eV": 0.26875486969947815
+      }
+    },
+    {
+      "epoch": 13,
+      "training_loss": 0.22461952741146088,
+      "validation_mae": {
+        "dipole_D": 0.643349826335907,
+        "HOMO_eV": 0.1793975532054901,
+        "LUMO_eV": 0.2172301709651947,
+        "HOMO_LUMO_gap_eV": 0.28535962104797363
+      }
+    },
+    {
+      "epoch": 14,
+      "training_loss": 0.2224273140668869,
+      "validation_mae": {
+        "dipole_D": 0.6484436988830566,
+        "HOMO_eV": 0.17323407530784607,
+        "LUMO_eV": 0.2133757770061493,
+        "HOMO_LUMO_gap_eV": 0.26495790481567383
+      }
+    },
+    {
+      "epoch": 15,
+      "training_loss": 0.21744494366645814,
+      "validation_mae": {
+        "dipole_D": 0.634574830532074,
+        "HOMO_eV": 0.17003923654556274,
+        "LUMO_eV": 0.19889040291309357,
+        "HOMO_LUMO_gap_eV": 0.2571556568145752
+      }
+    },
+    {
+      "epoch": 16,
+      "training_loss": 0.21366740162372588,
+      "validation_mae": {
+        "dipole_D": 0.6284629106521606,
+        "HOMO_eV": 0.18307316303253174,
+        "LUMO_eV": 0.20626118779182434,
+        "HOMO_LUMO_gap_eV": 0.27880531549453735
+      }
+    },
+    {
+      "epoch": 17,
+      "training_loss": 0.21450313172340393,
+      "validation_mae": {
+        "dipole_D": 0.629054844379425,
+        "HOMO_eV": 0.17448945343494415,
+        "LUMO_eV": 0.2068769782781601,
+        "HOMO_LUMO_gap_eV": 0.25904926657676697
+      }
+    },
+    {
+      "epoch": 18,
+      "training_loss": 0.20934252927303315,
+      "validation_mae": {
+        "dipole_D": 0.6229522824287415,
+        "HOMO_eV": 0.17169895768165588,
+        "LUMO_eV": 0.2042747586965561,
+        "HOMO_LUMO_gap_eV": 0.266796350479126
+      }
+    },
+    {
+      "epoch": 19,
+      "training_loss": 0.20943757519721984,
+      "validation_mae": {
+        "dipole_D": 0.6303645968437195,
+        "HOMO_eV": 0.16864313185214996,
+        "LUMO_eV": 0.20392350852489471,
+        "HOMO_LUMO_gap_eV": 0.25307515263557434
+      }
+    },
+    {
+      "epoch": 20,
+      "training_loss": 0.20536148369312288,
+      "validation_mae": {
+        "dipole_D": 0.6381343007087708,
+        "HOMO_eV": 0.17239388823509216,
+        "LUMO_eV": 0.19494900107383728,
+        "HOMO_LUMO_gap_eV": 0.256113737821579
+      }
+    }
+  ],
+  "wall_seconds": 1142.5898127555847,
+  "checkpoint": "results/qm9_graph_transformer.pt",
+  "scope_note": "QM9 contains H/C/N/O/F chemistry. Transfer to sulfur PAGs is out-of-domain and is evaluated separately; it is not assumed."
+}
